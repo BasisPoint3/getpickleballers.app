@@ -138,9 +138,9 @@ function rally(s, won) {
 }
 const winnerOf = ({ scores: [a, b] }) => (a >= 11 && a - b >= 2 ? 0 : b >= 11 && b - a >= 2 ? 1 : null);
 
-// What the app would say about each result (lib/stats/stories.ts).
+// What the app would say about each result (lib/stats/stories.ts), after the games in games.js.
 const STORIES = [
-  "First time Alex and Dana ever teamed up, and they’re undefeated.",
+  "Alex and Dana are 5–\u20600 as a team. Still unsolved.",
   "Upset alert: Mei and Tom take down the favorites.",
 ];
 
