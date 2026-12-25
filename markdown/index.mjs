@@ -9,13 +9,13 @@ import { toMarkdown } from './convert.mjs';
 
 const SITE = 'https://getpickleballers.app';
 
-/** Every page except the redirects, "page not found" and the iPhone app's private links, in the order /llms.txt lists them. */
+/** Every page except the redirects, "page not found", the iPhone app's private links and its waitlist, in the order /llms.txt lists them. */
 const SECTIONS = {
   Pickleballers: ['index.html', 'features.html', 'pricing.html', 'self-host.html', 'welcome/privacy.html'],
   Articles: ['articles/index.html', 'articles/*'],
-  'iPhone app (in testing)': ['waitlist/index.html', 'support/index.html', 'privacy/index.html'],
+  'iPhone app (in testing)': ['support/index.html', 'privacy/index.html'],
 };
-const SKIP = [/^404\.html$/, /^join\.html$/, /^live\.html$/, /^guides\//];
+const SKIP = [/^404\.html$/, /^join\.html$/, /^live\.html$/, /^waitlist\//, /^guides\//];
 
 const address = (file) => `${SITE}/${file.replace(/(^|\/)index\.html$/, '$1').replace(/^(features|pricing|self-host)\.html$/, '$1')}`;
 const markdownFile = (file) => (file === 'index.html' ? 'index.md' : file.replace(/(\/index)?\.html$/, '.md'));
