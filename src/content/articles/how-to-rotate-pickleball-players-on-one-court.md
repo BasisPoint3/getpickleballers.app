@@ -97,4 +97,4 @@ It depends on your group, but 15 minutes for a game to 11 is a good guess for pl
 
 ## The short version
 
-Four on, four off, next in line. Swap two at a time when you have eight, and shuffle every round when you have twelve. If you're still getting your group together, start with [how to start a pickleball league at work](/blog/how-to-start-a-pickleball-league-at-work/).
+Four on, four off, next in line. Swap two at a time when you have eight, and shuffle every round when you have twelve. If you're still getting your group together, start with [how to start a pickleball league at work](/articles/how-to-start-a-pickleball-league-at-work/).

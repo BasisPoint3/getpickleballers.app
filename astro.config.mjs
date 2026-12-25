@@ -6,10 +6,10 @@ import { defineConfig } from 'astro/config';
 // pages in public/ are copies of the app's own pages and need no build.
 export default defineConfig({
   site: 'https://getpickleballers.app',
-  // The posts used to be guides. Old links still work.
+  // The articles used to be guides. Old links still work.
   redirects: {
-    '/guides': '/blog/',
-    '/guides/how-to-keep-score-in-pickleball': '/blog/how-to-keep-score-in-pickleball/',
+    '/guides': '/articles/',
+    '/guides/how-to-keep-score-in-pickleball': '/articles/how-to-keep-score-in-pickleball/',
   },
   integrations: [
     sitemap({

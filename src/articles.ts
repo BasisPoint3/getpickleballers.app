@@ -1,8 +1,8 @@
 import { getCollection } from 'astro:content';
 
-/** Every post, newest first. Drafts only show up in `npm run dev`. */
-export const allPosts = async () =>
-  (await getCollection('blog', ({ data }) => import.meta.env.DEV || !data.draft)).sort(
+/** Every article, newest first. Drafts only show up in `npm run dev`. */
+export const allArticles = async () =>
+  (await getCollection('articles', ({ data }) => import.meta.env.DEV || !data.draft)).sort(
     (a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf() || a.id.localeCompare(b.id),
   );
 

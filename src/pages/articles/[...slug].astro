@@ -1,11 +1,11 @@
 ---
 import { type CollectionEntry, render } from 'astro:content';
-import PostList from '../../components/PostList.astro';
+import ArticleList from '../../components/ArticleList.astro';
 import Site from '../../layouts/Site.astro';
-import { allPosts, longDate } from '../../posts';
+import { allArticles, longDate } from '../../articles';
 
 export async function getStaticPaths() {
-  const posts = await allPosts();
+  const posts = await allArticles();
   return posts.map((post) => ({
     params: { slug: post.id },
     props: { post, more: posts.filter((p) => p.id !== post.id).slice(0, 2) },
@@ -13,8 +13,8 @@ export async function getStaticPaths() {
 }
 
 interface Props {
-  post: CollectionEntry<'blog'>;
-  more: CollectionEntry<'blog'>[];
+  post: CollectionEntry<'articles'>;
+  more: CollectionEntry<'articles'>[];
 }
 const { post, more } = Astro.props;
 const { title, description, publishDate, updatedDate } = post.data;
@@ -38,7 +38,7 @@ const facts = {
 <Site title={title} description={description} type="article" facts={facts}>
   <article class="post">
     <header>
-      <a class="back" href="/blog/">Blog</a>
+      <a class="back" href="/articles/">Articles</a>
       <h1>{title}</h1>
       <p class="note">
         {updatedDate ? 'Updated' : 'Published'} <time datetime={day(updatedDate ?? publishDate)}>{longDate(updatedDate ?? publishDate)}</time>
@@ -54,7 +54,7 @@ const facts = {
   {more.length > 0 && (
     <section class="more">
       <h2>Read next</h2>
-      <PostList posts={more} heading="h3" />
+      <ArticleList posts={more} heading="h3" />
     </section>
   )}
 </Site>

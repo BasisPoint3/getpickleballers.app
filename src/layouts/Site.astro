@@ -2,7 +2,7 @@
 // A page that looks like the rest of the website. The top bar and footer come
 // from public/pricing.html, so there isn't another copy to keep up to date.
 import page from '../../public/pricing.html?raw';
-import '../styles/blog.css';
+import '../styles/articles.css';
 
 interface Props {
   title: string;
@@ -23,7 +23,7 @@ const part = (pattern: RegExp) => {
 };
 const topBar = part(/<header class="nav">[\s\S]*?<\/header>/)
   .replaceAll(' aria-current="page"', '')
-  .replaceAll('href="/blog/"', Astro.url.pathname.startsWith('/blog') ? 'href="/blog/" aria-current="true"' : 'href="/blog/"');
+  .replaceAll('href="/articles/"', Astro.url.pathname.startsWith('/articles') ? 'href="/articles/" aria-current="true"' : 'href="/articles/"');
 const footer = part(/<footer class="foot">[\s\S]*?<\/footer>/);
 ---
 

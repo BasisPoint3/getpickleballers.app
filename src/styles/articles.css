@@ -1,4 +1,4 @@
-/* The blog, on top of public/welcome/style.css, which has the colors and the frame. */
+/* The articles, on top of public/welcome/style.css, which has the colors and the frame. */
 .posts { display: grid; gap: 16px; max-width: 760px; margin-inline: auto; padding: 0; list-style: none; }
 .posts a { display: grid; gap: 8px; height: 100%; align-content: start; color: inherit; text-decoration: none; transition: transform 0.25s; }
 @media (hover: hover) { .posts a:hover { transform: translateY(-3px); } }

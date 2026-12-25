@@ -55,7 +55,7 @@ Copy this and change the details:
 
 New people decide whether to come back based on how long they sat on the bench. Keep it simple: four play, they come off, and whoever has been waiting goes on next.
 
-Some group sizes need a small twist, or the same four people play each other all night. We wrote those down in [how to rotate 4 to 12 players on one court](/blog/how-to-rotate-pickleball-players-on-one-court/).
+Some group sizes need a small twist, or the same four people play each other all night. We wrote those down in [how to rotate 4 to 12 players on one court](/articles/how-to-rotate-pickleball-players-on-one-court/).
 
 Mix up the teams too. Put a stronger player with a newer one, and change partners every game. Close games are more fun for everybody, including the people who win them.
 
@@ -63,7 +63,7 @@ Mix up the teams too. Put a stronger player with a newer one, and change partner
 
 This is the part that made ours stick. Once we started writing down results, people got more competitive, in a good way. There was trash talk in the office before our weekly game. People told me they were looking forward to it. Somebody once wanted to bet $100 on a one-on-one match.
 
-A score gives people a reason to come back: a streak to protect, or a loss to fix. If anyone is new to it, send them [how to keep score in pickleball](/blog/how-to-keep-score-in-pickleball/) before the first game. The three-number call confuses everyone once.
+A score gives people a reason to come back: a streak to protect, or a loss to fix. If anyone is new to it, send them [how to keep score in pickleball](/articles/how-to-keep-score-in-pickleball/) before the first game. The three-number call confuses everyone once.
 
 A notebook works. So does a spreadsheet, until someone has to update it.
 
