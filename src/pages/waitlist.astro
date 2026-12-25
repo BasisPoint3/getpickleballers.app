@@ -1,9 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
 import { WAITLIST_FORM_URL, APP_STORE_URL } from '../consts';
+
+// Hidden from search until there's an app to get: people looking for us should
+// find the web app. When there is, also undo it in astro.config.mjs and markdown/index.mjs.
 ---
 
-<Base title="Get the app" description="Pickleballers is in testing. Leave your email and hear when it's on the App Store.">
+<Base title="Get the app" description="Pickleballers is in testing. Leave your email and hear when it's on the App Store." noindex>
   <article class="prose">
     <h1>Get the app</h1>
     {APP_STORE_URL ? (
