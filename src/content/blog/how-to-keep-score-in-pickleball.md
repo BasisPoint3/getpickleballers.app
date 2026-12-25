@@ -3,7 +3,6 @@ title: "How to Keep Score in Pickleball (Doubles and Singles)"
 description: "The three-number call, who serves next, side outs and win by 2, in plain words, with a worked game."
 query: "how to keep score in pickleball"
 publishDate: 2026-10-19
-tags: [scoring]
 ---
 
 In pickleball only the serving team can score, and a game goes to 11 points, win by 2. In doubles the score is called as three numbers: your team's score, the other team's score, and whether you are your team's first or second server. That third number is what trips most people up, and it is the whole trick to keeping score.
@@ -88,7 +87,7 @@ Serving first is an advantage, because only the serving team can score. Starting
 
 ### Does the receiving team ever score?
 
-Not in side-out scoring, which is what nearly all recreational play uses. Some leagues and professional events use rally scoring, where every rally scores a point for whoever won it. If your group plays rally scoring, this guide's serving rules still apply but the numbers move faster.
+Not in side-out scoring, which is what nearly all recreational play uses. Some leagues and professional events use rally scoring, where every rally scores a point for whoever won it. If your group plays rally scoring, the serving rules here still apply but the numbers move faster.
 
 ### Do we switch sides after a side out?
 

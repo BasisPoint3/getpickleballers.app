@@ -1,5 +1,7 @@
 # The guide loop: the plan for getpickleballers.app
 
+> **Changed December 25, 2026:** the guides are now the blog, at `/blog/`, in `src/content/blog/`. The home page sells the web app. The daily loop below was never built and isn't the plan: we write a few very good posts instead (`README.md`, and `docs/marketing.md` in the `pickleballers-webapp` repo).
+
 > **Status (2026-10-20):** the site is live; the loop is planned, not built. The plan copies Rasty Turek's Vaultaire growth loop onto this site: Claude wakes up every morning, finds the search queries the site is shown for but not clicked on, and writes one guide a day. This file is the site's own copy of the plan. The app-side half (the link bases, the decisions D-114 to D-116, how it sits beside the app's milestones) is `pickleball-app/docs/WEBSITE.md`, and the growth milestones G0 and G4 are tracked in `pickleball-app/docs/MARKETING.md`.
 
 ## Contents

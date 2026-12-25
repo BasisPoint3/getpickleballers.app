@@ -1,0 +1,60 @@
+---
+// A page that looks like the rest of the website. The top bar and footer come
+// from public/pricing.html, so there isn't another copy to keep up to date.
+import page from '../../public/pricing.html?raw';
+import '../styles/blog.css';
+
+interface Props {
+  title: string;
+  description: string;
+  type?: 'website' | 'article';
+  /** Facts about the page for Google: https://schema.org */
+  facts?: Record<string, unknown>;
+  noindex?: boolean;
+}
+const { title, description, type = 'website', facts, noindex } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const picture = new URL('/welcome/img/share.png', Astro.site).href;
+
+const part = (pattern: RegExp) => {
+  const found = page.match(pattern)?.[0];
+  if (!found) throw new Error(`Site.astro can't find ${pattern} in public/pricing.html`);
+  return found;
+};
+const topBar = part(/<header class="nav">[\s\S]*?<\/header>/)
+  .replaceAll(' aria-current="page"', '')
+  .replaceAll('href="/blog/"', Astro.url.pathname.startsWith('/blog') ? 'href="/blog/" aria-current="true"' : 'href="/blog/"');
+const footer = part(/<footer class="foot">[\s\S]*?<\/footer>/);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title} | Pickleballers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content="Pickleballers" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={picture} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f5f5f5" />
+    <link rel="icon" type="image/png" href="/welcome/img/ball-small.png" />
+    <link rel="apple-touch-icon" href="/apple-icon.png" />
+    <link rel="stylesheet" href="/welcome/heroui.css" />
+    <link rel="stylesheet" href="/welcome/style.css" />
+    {facts && <script is:inline type="application/ld+json" set:html={JSON.stringify(facts).replaceAll('<', '\\u003c')} />}
+  </head>
+  <body class="light">
+    <Fragment set:html={topBar} />
+    <main><slot /></main>
+    <Fragment set:html={footer} />
+    <script is:inline type="module" src="/welcome/track.js"></script>
+  </body>
+</html>

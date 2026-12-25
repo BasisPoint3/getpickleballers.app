@@ -6,7 +6,7 @@ query here, writes its guide, and ticks it. Intent in brackets. Reorder freely.
 
 ## Scoring and the rules
 
-- [x] how to keep score in pickleball [the 0-0-2 call, side-out, singles and doubles] → guides/how-to-keep-score-in-pickleball
+- [x] how to keep score in pickleball [the 0-0-2 call, side-out, singles and doubles] → blog/how-to-keep-score-in-pickleball
 - [ ] what does 0-0-2 mean in pickleball [the three numbers]
 - [ ] side out scoring vs rally scoring pickleball [both, and which the app uses]
 - [ ] who serves first in pickleball doubles [the second-server rule]
@@ -28,8 +28,8 @@ query here, writes its guide, and ticks it. Intent in brackets. Reorder freely.
 
 - [ ] how to run a pickleball round robin [with 8, 12 and 16 players]
 - [ ] pickleball round robin schedule for 8 players [a printable]
-- [ ] how to organize a pickleball league at work [the league's own story]
-- [ ] pickleball drop in play rotation [paddle stacking, the four-off rule]
+- [x] how to organize a pickleball league at work [the league's own story] → blog/how-to-start-a-pickleball-league-at-work
+- [x] pickleball drop in play rotation [paddle stacking, the four-off rule] → blog/how-to-rotate-pickleball-players-on-one-court
 - [ ] pickleball ladder league rules [the format]
 - [ ] pickleball league tracker spreadsheet [the Sheet, and why it stops being enough]
 

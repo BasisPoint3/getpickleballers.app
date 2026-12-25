@@ -1,0 +1,38 @@
+/* The blog, on top of public/welcome/style.css, which has the colors and the frame. */
+.posts { display: grid; gap: 16px; max-width: 760px; margin-inline: auto; padding: 0; list-style: none; }
+.posts a { display: grid; gap: 8px; height: 100%; align-content: start; color: inherit; text-decoration: none; transition: transform 0.25s; }
+@media (hover: hover) { .posts a:hover { transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { .posts a { transition: none; } }
+.posts h2, .posts h3 { font-size: 1.35rem; line-height: 1.25; font-weight: 600; letter-spacing: -0.025em; }
+.posts small { color: var(--muted); font-size: 0.92rem; }
+
+.post { max-width: 680px; margin-inline: auto; padding-top: clamp(20px, 4vw, 48px); }
+.post header { display: grid; justify-items: start; gap: 14px; }
+.post h1 { font-size: clamp(2.2rem, 5.4vw, 3.4rem); line-height: 1.08; }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: var(--accent-soft-foreground); }
+.back::before { content: "←"; margin-right: 6px; }
+
+.words { margin-top: 32px; font-size: 1.08rem; line-height: 1.7; }
+.words > * + * { margin-top: 1.1em; }
+.words h2 { margin-top: 2em; font-size: clamp(1.55rem, 3vw, 1.9rem); line-height: 1.2; letter-spacing: -0.03em; }
+.words h3 { margin-top: 1.6em; }
+.words :is(h2, h3) + * { margin-top: 0.6em; }
+.words a { color: var(--accent-soft-foreground); text-decoration: underline; text-underline-offset: 3px; }
+.words ul { list-style: disc; }
+.words ol { list-style: decimal; }
+.words :is(ul, ol) { padding-left: 1.4em; }
+.words li + li { margin-top: 0.5em; }
+.words li::marker { color: var(--muted); }
+.words strong { font-weight: 600; }
+.words blockquote { padding: 16px 20px; border-radius: 20px; background: var(--accent-soft); }
+/* Wide tables slide sideways on a phone instead of stretching the page. */
+.words table { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border-radius: 20px; background: var(--surface); box-shadow: var(--surface-shadow); font-size: 0.98rem; line-height: 1.5; }
+.words :is(th, td) { padding: 12px 16px; text-align: left; vertical-align: top; }
+.words th { color: var(--muted); font-size: 0.92rem; font-weight: 500; }
+.words tbody tr { border-top: 1px solid var(--separator); }
+
+.post aside { display: grid; justify-items: start; gap: 12px; margin-top: 56px; }
+.post aside h2 { font-size: 1.5rem; letter-spacing: -0.03em; }
+.post aside .button { margin-top: 6px; }
+.more { max-width: 680px; margin: 64px auto 0; }
+.more h2 { margin-bottom: 20px; font-size: 1.5rem; letter-spacing: -0.03em; }
