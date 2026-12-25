@@ -15,6 +15,7 @@ The app-side half, and the decisions D-114 to D-116, are in
 | :-- | :-- |
 | `public/index.html`, `features.html`, `pricing.html`, `self-host.html`, `public/welcome/` | The website for the web app: plain HTML, CSS and JavaScript. The top bar and footer are repeated on every page, so change all five. `welcome/privacy.html` is the web app's privacy page; `/privacy/` is the iPhone app's. A changed picture needs a new name |
 | `heroui/` | The HeroUI pieces those pages use. `npm run heroui` makes `public/welcome/heroui.css`; never edit that file by hand |
+| `public/welcome/member.js` | Shows "Open app" instead of "Sign in" to people signed in to the app. It reads a cookie the app sets for this purpose (`lib/auth/website-hint.ts` there) |
 | `public/welcome/track.js`, `src/pages/analytics.json.ts` | Counts visits and "Start your league" taps with PostHog, without cookies. The token is the `POSTHOG_PROJECT_TOKEN` variable in this repo's Actions settings; without it nothing is counted |
 | `src/pages/` | The articles, the page for wrong addresses, privacy, support, waitlist |
 | `src/content/articles/*.md` | The articles: one Markdown file each, and the file name is the address. How to write one is in `README.md`. It used to be `/guides/`, and the old links redirect (`astro.config.mjs`). The look is `src/layouts/Site.astro` and `src/styles/articles.css`; the top bar and footer are read from `public/pricing.html`. Frontmatter is typed in `src/content.config.ts`; a missing field fails the build |

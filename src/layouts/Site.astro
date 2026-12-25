@@ -47,6 +47,7 @@ const footer = part(/<footer class="foot">[\s\S]*?<\/footer>/);
     <meta name="theme-color" content="#f5f5f5" />
     <link rel="icon" type="image/png" href="/welcome/img/ball-small.png" />
     <link rel="apple-touch-icon" href="/apple-icon.png" />
+    <script is:inline src="/welcome/member.js"></script>
     <link rel="stylesheet" href="/welcome/heroui.css" />
     <link rel="stylesheet" href="/welcome/style.css" />
     {facts && <script is:inline type="application/ld+json" set:html={JSON.stringify(facts).replaceAll('<', '\\u003c')} />}
