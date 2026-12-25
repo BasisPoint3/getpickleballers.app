@@ -1,0 +1,22 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { longDate } from '../articles';
+
+interface Props {
+  posts: CollectionEntry<'articles'>[];
+  heading: 'h2' | 'h3';
+}
+const { posts, heading: Heading } = Astro.props;
+---
+
+<ul class="posts">
+  {posts.map(({ id, data }) => (
+    <li>
+      <a class="card card--default" href={`/articles/${id}/`}>
+        <Heading>{data.title}</Heading>
+        <p>{data.description}</p>
+        <small>{data.draft ? 'Draft: only you can see this' : longDate(data.publishDate)}</small>
+      </a>
+    </li>
+  ))}
+</ul>

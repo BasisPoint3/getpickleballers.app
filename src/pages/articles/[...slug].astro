@@ -1,0 +1,60 @@
+---
+import { type CollectionEntry, render } from 'astro:content';
+import ArticleList from '../../components/ArticleList.astro';
+import Site from '../../layouts/Site.astro';
+import { allArticles, longDate } from '../../articles';
+
+export async function getStaticPaths() {
+  const posts = await allArticles();
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post, more: posts.filter((p) => p.id !== post.id).slice(0, 2) },
+  }));
+}
+
+interface Props {
+  post: CollectionEntry<'articles'>;
+  more: CollectionEntry<'articles'>[];
+}
+const { post, more } = Astro.props;
+const { title, description, publishDate, updatedDate } = post.data;
+const { Content } = await render(post);
+const day = (date: Date) => date.toISOString().slice(0, 10);
+const us = { '@type': 'Organization', name: 'Pickleballers', url: 'https://getpickleballers.app/' };
+const facts = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  datePublished: day(publishDate),
+  dateModified: day(updatedDate ?? publishDate),
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+  image: new URL('/welcome/img/share.png', Astro.site).href,
+  author: us,
+  publisher: us,
+};
+---
+
+<Site title={title} description={description} type="article" facts={facts}>
+  <article class="post">
+    <header>
+      <a class="back" href="/articles/">Articles</a>
+      <h1>{title}</h1>
+      <p class="note">
+        {updatedDate ? 'Updated' : 'Published'} <time datetime={day(updatedDate ?? publishDate)}>{longDate(updatedDate ?? publishDate)}</time>
+      </p>
+    </header>
+    <div class="words"><Content /></div>
+    <aside class="card card--default">
+      <h2>Give your league something to talk about</h2>
+      <p>Tap in the score at the court. Pickleballers keeps the standings, the streaks and the proof. It’s free right now.</p>
+      <a class="button button--primary button--lg" href="https://play.getpickleballers.app/start">Start your league</a>
+    </aside>
+  </article>
+  {more.length > 0 && (
+    <section class="more">
+      <h2>Read next</h2>
+      <ArticleList posts={more} heading="h3" />
+    </section>
+  )}
+</Site>

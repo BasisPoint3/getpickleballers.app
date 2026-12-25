@@ -1,0 +1,15 @@
+---
+import ArticleList from '../../components/ArticleList.astro';
+import Site from '../../layouts/Site.astro';
+import { allArticles } from '../../articles';
+
+const posts = await allArticles();
+---
+
+<Site title="Pickleball league tips" description="How to start a pickleball league, share one court, keep score and give everyone a reason to come back next week.">
+  <section class="top">
+    <h1>Run a league <span>people clear their calendar for.</span></h1>
+    <p>Starting one, sharing the court and settling the score.</p>
+  </section>
+  <ArticleList posts={posts} heading="h2" />
+</Site>
