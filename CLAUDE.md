@@ -1,6 +1,9 @@
 # getpickleballers.app
 
-The website for **Pickleballers**, the iPhone and Apple Watch app in the
+The website for **Pickleballers**. The home, features, pricing and self-host
+pages sell the web app at `play.getpickleballers.app` (the `pickleballers-webapp`
+repo: read its `docs/messaging.md` and `docs/marketing.md` before changing
+them). The rest belongs to the iPhone and Apple Watch app in the
 `pickleball-app` repo checked out beside this one. The plan for this site and
 for the daily guide loop is [`docs/PLAN.md`](docs/PLAN.md); read it first.
 The app-side half, and the decisions D-114 to D-116, are in
@@ -10,7 +13,10 @@ The app-side half, and the decisions D-114 to D-116, are in
 
 | Path | What |
 | :-- | :-- |
-| `src/pages/` | The landing page, the guides index, privacy, support, waitlist |
+| `public/index.html`, `features.html`, `pricing.html`, `self-host.html`, `public/welcome/` | The website for the web app: plain HTML, CSS and JavaScript. The top bar and footer are repeated on every page, so change all five. `welcome/privacy.html` is the web app's privacy page; `/privacy/` is the iPhone app's. A changed picture needs a new name |
+| `heroui/` | The HeroUI pieces those pages use. `npm run heroui` makes `public/welcome/heroui.css`; never edit that file by hand |
+| `public/welcome/track.js`, `src/pages/analytics.json.ts` | Counts visits and "Start your league" taps with PostHog, without cookies. The token is the `POSTHOG_PROJECT_TOKEN` variable in this repo's Actions settings; without it nothing is counted |
+| `src/pages/` | The guides index, privacy, support, waitlist |
 | `src/content/guides/*.md` | One Markdown file per guide. Frontmatter is typed in `src/content.config.ts`; a missing field fails the build |
 | `src/layouts/`, `src/components/`, `src/styles/global.css` | The look: the app's tokens (Ink, Chalk, Ball, Court Blue, Coral) from `pickleball-app/docs/DESIGN.md` |
 | `src/consts.ts` | The site's name, the support address, the waitlist form and App Store links. Empty strings mean "not yet" |

@@ -21,6 +21,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Turns on counting visits. Settings > Secrets and variables > Actions > Variables.
+      POSTHOG_PROJECT_TOKEN: ${{ vars.POSTHOG_PROJECT_TOKEN }}
     steps:
       - uses: actions/checkout@v7
       - uses: withastro/action@v6
