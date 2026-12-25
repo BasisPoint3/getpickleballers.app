@@ -126,7 +126,7 @@ blockquote {
 .nav a:hover { background: var(--fill); }
 .nav a.nav-cta { background: var(--accent); color: var(--accent-fg); }
 .nav a.nav-cta:hover { background: var(--ball-pressed); }
-@media (max-width: 480px) { .wordmark { font-size: 19px; } .wordmark img { width: 24px; height: 24px; } .nav { gap: 2px; } .nav a { padding: 8px 12px; font-size: 15px; } }
+@media (max-width: 480px) { .wordmark { font-size: 19px; } .wordmark img { width: 24px; height: 24px; } .nav a { padding: 8px 12px; font-size: 15px; } .nav a:not(.nav-cta) { display: none; } /* It’s in the footer too. */ }
 main { flex: 1; padding: 16px 0 64px; }
 .site-footer { border-top: 1px solid var(--rule); padding: 24px 0 40px; color: var(--muted); font-size: 15px; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
