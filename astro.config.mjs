@@ -1,6 +1,7 @@
 // @ts-check
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
+import markdown from './markdown/index.mjs';
 
 // getpickleballers.app: a static site on GitHub Pages. The join and live
 // pages in public/ are copies of the app's own pages and need no build.
@@ -18,5 +19,6 @@ export default defineConfig({
       // The two app pages are noindex and carry a token after the #.
       filter: (page) => !page.endsWith('/join.html') && !page.endsWith('/live.html'),
     }),
+    markdown(),
   ],
 });
