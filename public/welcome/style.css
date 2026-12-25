@@ -344,6 +344,7 @@ main > .alert { max-width: 760px; margin-inline: auto; }
 .plan h2 { font-size: 1.3rem; letter-spacing: -0.02em; }
 .plan .price { color: var(--muted); }
 .plan .price strong { font: 800 3.6rem/1 Geist, system-ui, sans-serif; letter-spacing: -0.05em; color: var(--foreground); }
+.plan .yearly { width: fit-content; padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-soft-foreground); font-size: 0.95rem; font-weight: 500; }
 .plan ul { display: grid; gap: 12px; margin: 6px 0 12px; }
 .plan li { display: flex; gap: 10px; }
 .plan li svg { flex: none; width: 20px; height: 26px; color: var(--accent); }
