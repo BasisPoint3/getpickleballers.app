@@ -1,0 +1,25 @@
+/*
+ * The HeroUI pieces the website uses, straight from @heroui/styles.
+ * `npm run heroui` turns this into public/welcome/heroui.css. To use another
+ * HeroUI component, add its import here and run that again.
+ * Class names: https://heroui.com/docs/react/components
+ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "@heroui/styles/base" layer(base);
+
+@import "@heroui/styles/components/button.css" layer(components);
+@import "@heroui/styles/components/link.css" layer(components);
+@import "@heroui/styles/components/card.css" layer(components);
+@import "@heroui/styles/components/chip.css" layer(components);
+@import "@heroui/styles/components/avatar.css" layer(components);
+@import "@heroui/styles/components/alert.css" layer(components);
+@import "@heroui/styles/components/separator.css" layer(components);
+@import "@heroui/styles/components/tabs.css" layer(components);
+@import "@heroui/styles/components/table.css" layer(components);
+@import "@heroui/styles/components/accordion.css" layer(components);
+
+@import "@heroui/styles/themes/default" layer(theme);
+@import "@heroui/styles/utilities";
+@import "@heroui/styles/variants";

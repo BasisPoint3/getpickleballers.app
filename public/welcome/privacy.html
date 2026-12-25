@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Privacy: Pickleballers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="What Pickleballers stores, who can see it, and how to delete it.">
+<meta property="og:title" content="Privacy: Pickleballers">
+<meta property="og:description" content="What Pickleballers stores, who can see it, and how to delete it.">
+<meta name="theme-color" content="#f5f5f5">
+<link rel="canonical" href="https://getpickleballers.app/welcome/privacy.html">
+<link rel="icon" type="image/png" href="/welcome/img/ball-small.png">
+<link rel="apple-touch-icon" href="/apple-icon.png">
+<link rel="stylesheet" href="/welcome/heroui.css">
+<link rel="stylesheet" href="/welcome/style.css">
+</head>
+<body class="light">
+
+<header class="nav">
+  <a class="logo" href="/"><img src="/welcome/img/ball-small.png" alt="" width="36" height="36">Pickleballers</a>
+  <nav class="links" aria-label="Pages">
+    <a class="button button--ghost" href="/features">Features</a>
+    <a class="button button--ghost" href="/pricing">Pricing</a>
+    <a class="button button--ghost" href="/self-host">Run it yourself</a>
+  </nav>
+  <div class="ends">
+    <a class="button button--ghost signin" href="https://play.getpickleballers.app/join">Sign in</a>
+    <a class="button button--primary" href="https://play.getpickleballers.app/start" aria-label="Start your league">Start<span class="long"> your league</span></a>
+    <details class="menu">
+      <summary class="button button--ghost button--icon-only" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></summary>
+      <nav aria-label="Menu">
+        <a class="button button--ghost" href="/features">Features</a>
+        <a class="button button--ghost" href="/pricing">Pricing</a>
+        <a class="button button--ghost" href="/self-host">Run it yourself</a>
+        <a class="button button--ghost signin2" href="https://play.getpickleballers.app/join">Sign in</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main>
+  <div class="privacy">
+  <h1>Privacy</h1>
+  <p>Pickleballers keeps score for your league. This is what it stores to do that.</p>
+  <h2>What we keep</h2>
+  <ul>
+    <li><strong>Your email address.</strong> We use it to know it’s you when you sign in, and nothing else.</li>
+    <li><strong>Your league.</strong> The names people type in, who has joined, and the games: who played, the score, when, and any location or notes someone adds.</li>
+    <li><strong>A sign-in cookie,</strong> so you stay signed in. Your phone also keeps a few settings and any games waiting for signal.</li>
+    <li><strong>A count of what gets used,</strong> so we know what to fix. That’s which pages people open, and when someone signs in, joins or sets up a league, starts or logs a game, or shares a recap. When you’re signed in, it’s counted under your league’s ID, a random code. We could look up which league that is, but we don’t record which person it was.</li>
+    <li><strong>PostHog does the counting.</strong> We never send it names, emails, scores or invite links. It adds no cookies and doesn’t record your screen. PostHog also sees basics like your type of phone, browser, language and time zone. It uses your internet address to count visits, then removes it.</li>
+  </ul>
+  <h2>Who can see it</h2>
+  <ul>
+    <li>Names and games are for members of your league. Anyone with its invite link can join, and people can share recap pictures wherever they like.</li>
+    <li>Other members don’t see your email address in the app.</li>
+    <li>The companies that run our servers (Render) and our database (Neon) store it for us. Resend delivers sign-in codes by email.</li>
+    <li>We don’t sell it or show ads.</li>
+  </ul>
+  <h2>Leaving</h2>
+  <p>Whoever runs your league can remove you, which deletes your email address from that league. Your name stays on games you played.</p>
+  <p>If you own a league, you can delete it in Settings. That deletes its games, players and members’ email addresses for good.</p>
+  <p class="note">Last updated December 24, 2026</p>
+  </div>
+
+</main>
+
+<footer class="foot">
+  <a class="logo" href="/"><img src="/welcome/img/ball-small.png" alt="" width="28" height="28">Pickleballers</a>
+  <p>Made for people who swear it’s just for fun.</p>
+  <nav aria-label="More pages"><a href="/features">Features</a><a href="/pricing">Pricing</a><a href="/self-host">Run it yourself</a><a href="/welcome/privacy.html">Privacy</a></nav>
+</footer>
+
+<script type="module" src="/welcome/paddles.js"></script>
+<script type="module" src="/welcome/track.js"></script>
+</body>
+</html>

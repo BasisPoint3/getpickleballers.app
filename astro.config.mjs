@@ -8,6 +8,8 @@ export default defineConfig({
   site: 'https://getpickleballers.app',
   integrations: [
     sitemap({
+      // Plain pages in public/, which the sitemap can't find by itself.
+      customPages: ['', 'features', 'pricing', 'self-host', 'welcome/privacy.html'].map((page) => `https://getpickleballers.app/${page}`),
       // The two app pages are noindex and carry a token after the #.
       filter: (page) => !page.endsWith('/join.html') && !page.endsWith('/live.html'),
     }),

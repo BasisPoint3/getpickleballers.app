@@ -10,10 +10,16 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "heroui": "node heroui/build.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
     "astro": "^7.4.1"
+  },
+  "devDependencies": {
+    "@heroui/styles": "3.2.9",
+    "@tailwindcss/node": "4.3.3",
+    "tailwindcss": "4.3.3"
   }
 }
