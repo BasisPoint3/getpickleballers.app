@@ -50,5 +50,9 @@ these, not how many do. Search Console will tell us more once it's connected.
 - **Sharing a court:** pickleball rotation for 6, 7 and 8 players, pickleball round
   robin 5 players, pickleball round robin 6 players 1 court. Many add "pdf" or
   "printable"
-- **Not used yet:** pickleball with 3 players, how to run a pickleball league,
-  pickleball spreadsheet template, corporate pickleball league
+- **For fun:** funny pickleball awards, pickleball trash talk lines, pickleball with
+  3 players. Each has an article
+- **Not used yet:** how to run a pickleball league, corporate pickleball league,
+  pickleball ladder league rules, pickleball handicap system
+- **Skipped:** pickleball team names. People search for it a lot, but big sites
+  already have lists of 150 or more. Nothing came up for fair or balanced teams

@@ -6,9 +6,10 @@ import { allArticles, longDate, readingTime } from '../../articles';
 
 export async function getStaticPaths() {
   const posts = await allArticles();
-  return posts.map((post) => ({
+  return posts.map((post, i) => ({
     params: { slug: post.id },
-    props: { post, more: posts.filter((p) => p.id !== post.id).slice(0, 2) },
+    // The next two in the list, starting over at the end, so every article gets read next.
+    props: { post, more: [...posts.slice(i + 1), ...posts.slice(0, i)].slice(0, 2) },
   }));
 }
 
