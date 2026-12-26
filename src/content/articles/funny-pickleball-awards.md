@@ -36,7 +36,7 @@ Give these out first. They get the best laughs, and they tell people that turnin
 
 | Award | Who gets it |
 | :-- | :-- |
-| **Bagel Baker** | Won a game 11–0 |
+| **Bagel Baker** | Won a game 11–0. The other team [got pickled](/articles/what-does-pickled-mean-in-pickleball/) |
 | **The Closer** | Won the most games by exactly 2 points |
 | **Hot Hand** | Longest winning streak |
 | **Rematch List** | Beat the most different people |

@@ -42,3 +42,6 @@
 .post aside .button { margin-top: 6px; }
 .more { max-width: 680px; margin: 64px auto 0; }
 .more h2 { margin-bottom: 20px; font-size: 1.5rem; letter-spacing: -0.03em; }
+
+/* So a five-column table still fits on a phone. */
+@media (max-width: 480px) { .words :is(th, td) { padding-inline: 10px; } }

@@ -7,6 +7,8 @@ publishDate: 2026-12-25
 
 The fairest way to share one pickleball court is a line. The first four people play. When the game ends, all four go to the back, and the next four in line step on. It works for any number of players, and nobody has to keep a chart.
 
+Want a chart for the fence? [Print them all (PDF)](/print/pickleball-rotation-charts.pdf).
+
 There's one catch: with exactly 8 or 12 people, the same four end up playing each other all night. The fix is easy, and it's below.
 
 ## How the line works
@@ -32,7 +34,7 @@ This is for one court and two hours, counting about 15 minutes for each game to 
 | 9 or 10 | 5 or 6 | 3 or 4 |
 | 11 or 12 | 7 or 8 | 2 or 3 |
 
-Eight is a sweet spot: you play about half the time and have someone to talk to for the other half. At 12, people wait about half an hour between games, so play to 9 or 7 to keep things moving, or book a second court.
+Eight is a sweet spot: you play about half the time and have someone to talk to for the other half. At 12, people wait about half an hour between games, so play to 9 or 7 to keep things moving, or book a second court and use a [two-court chart](/articles/pickleball-round-robin-charts/).
 
 Only three of you? Nobody has to rest: here's [how to play with 3 players](/articles/how-to-play-pickleball-with-3-players/).
 
@@ -110,7 +112,7 @@ The line decides who plays. It doesn't decide who's on which side. Once four peo
 
 - Put the strongest player with the newest one.
 - Don't repeat the last pairing.
-- If a game ends 11–2, change the teams before those four meet again.
+- If a game ends 11–2, change the teams before those four meet again, or [give the losing side a head start](/articles/pickleball-handicap/).
 
 Or let your phone do it. In [Pickleballers](/features#court) you pick your four, and it finds the fairest split it can while mixing in new pairings. That way nobody can blame whoever made the teams.
 
@@ -126,7 +128,7 @@ Take their paddle out and move everyone up. That's the nice thing about a line: 
 
 ### How long does a game take?
 
-It depends on your group, but 15 minutes for a game to 11 is a good guess for planning. Games between close teams run longer. If people are waiting a lot, play to 9 or 7.
+It depends on your group, but 15 minutes for a game to 11 is a good guess for planning. Here's [more on how long games take](/articles/how-long-does-a-pickleball-game-last/). Games between close teams run longer. If people are waiting a lot, play to 9 or 7.
 
 ## The short version
 
