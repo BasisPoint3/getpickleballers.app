@@ -25,6 +25,9 @@ npm run dev
    running a league, and link to one or two other articles.
 4. Open a pull request. Merging it publishes the article and adds it to the sitemap.
 
+The printable charts and score sheet are PDFs in `public/print/`. The charts come from
+the tables in the articles, so after changing one, run `node print/make.mjs`.
+
 Write an article when we know something useful, not to cover a keyword. Google
 treats lots of thin pages as spam. Every article is read by a person first, and
 nothing in it is made up.

@@ -28,7 +28,7 @@ You can leave out who served, how long it took and how the points went. The more
 
 | | Good for | Where it gets annoying |
 | :-- | :-- | :-- |
-| Notebook | A group of four, starting tonight | Somebody has to add it all up |
+| Notebook, or our [free score sheet](/articles/pickleball-score-sheet/) | A group of four, starting tonight | Somebody has to add it all up |
 | Spreadsheet | One person who likes spreadsheets | Typing on a phone at the court |
 | App | A group that plays every week | Everyone has to agree on one |
 

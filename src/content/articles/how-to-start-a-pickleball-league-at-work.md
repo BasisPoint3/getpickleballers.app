@@ -90,7 +90,7 @@ It's fine. Only four play at a time, so someone is always resting anyway. Five i
 
 ### Do we need a season, a schedule or playoffs?
 
-No. Weekly games with a running record are plenty. Add a tournament later if people ask for one.
+No. Weekly games with a running record are plenty. If people ask for more, here are [the other formats](/articles/pickleball-league-formats/) and [how to run a tournament at work](/articles/office-pickleball-tournament/).
 
 ### What if hardly anyone shows up?
 

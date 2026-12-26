@@ -21,16 +21,16 @@ query here, writes its guide, and ticks it. Intent in brackets. Reorder freely.
 - [x] how to rank players in a pickleball group [plus/minus explained for a group] → articles/how-to-keep-track-of-pickleball-scores
 - [ ] pickleball plus minus rating explained [the number]
 - [ ] DUPR alternative for casual pickleball [when you don't need a universal rating]
-- [ ] pickleball handicap system [the head start]
+- [x] pickleball handicap system [the head start] → articles/pickleball-handicap
 - [ ] how to tell if you are getting better at pickleball [the trend, the spread]
 
 ## Organizing a group or a night
 
-- [ ] how to run a pickleball round robin [with 8, 12 and 16 players]
-- [ ] pickleball round robin schedule for 8 players [a printable]
+- [x] how to run a pickleball round robin [with 8, 12 and 16 players] → articles/pickleball-round-robin-charts
+- [x] pickleball round robin schedule for 8 players [a printable] → articles/pickleball-round-robin-charts
 - [x] how to organize a pickleball league at work [the league's own story] → articles/how-to-start-a-pickleball-league-at-work
 - [x] pickleball drop in play rotation [paddle stacking, the four-off rule] → articles/how-to-rotate-pickleball-players-on-one-court
-- [ ] pickleball ladder league rules [the format]
+- [x] pickleball ladder league rules [the format] → articles/pickleball-league-formats
 - [x] pickleball league tracker spreadsheet [the Sheet, and why it stops being enough] → articles/how-to-keep-track-of-pickleball-scores
 
 ## The app's category
@@ -52,7 +52,12 @@ these, not how many do. Search Console will tell us more once it's connected.
   "printable"
 - **For fun:** funny pickleball awards, pickleball trash talk lines, pickleball with
   3 players. Each has an article
-- **Not used yet:** how to run a pickleball league, corporate pickleball league,
-  pickleball ladder league rules, pickleball handicap system
-- **Skipped:** pickleball team names. People search for it a lot, but big sites
-  already have lists of 150 or more. Nothing came up for fair or balanced teams
+- **Second round, each with an article:** how long does a pickleball game last,
+  pickled in pickleball meaning, pickleball handicap, pickleball league formats,
+  king of the court rules, corporate pickleball tournament, pickleball score sheet
+  printable, pickleball round robin 8, 9, 10 and 12 players
+- **Not used yet:** pickleball rally scoring rules, pickleball mixer format, fun
+  pickleball games for large groups, pickleball self rating chart
+- **Skipped:** jokes, captions, puns, party ideas and team names. People search for
+  them a lot, but big sites already have long lists. Nothing came up for fair or
+  balanced teams
