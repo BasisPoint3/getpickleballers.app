@@ -34,6 +34,8 @@ This is for one court and two hours, counting about 15 minutes for each game to 
 
 Eight is a sweet spot: you play about half the time and have someone to talk to for the other half. At 12, people wait about half an hour between games, so play to 9 or 7 to keep things moving, or book a second court.
 
+Only three of you? Nobody has to rest: here's [how to play with 3 players](/articles/how-to-play-pickleball-with-3-players/).
+
 ## Five players: everyone partners with everyone
 
 Five people can play five games where each person sits out once and partners with every other player exactly once. Give everyone a letter:

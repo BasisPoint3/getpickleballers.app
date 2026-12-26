@@ -61,7 +61,7 @@ Mix up the teams too. Put a stronger player with a newer one, and change partner
 
 ## Keep score from the first week
 
-This is the part that made ours stick. Once we started writing down results, people got more competitive, in a good way. There was trash talk in the office before our weekly game. People told me they were looking forward to it. Somebody once wanted to bet $100 on a one-on-one match.
+This is the part that made ours stick. Once we started writing down results, people got more competitive, in a good way. There was [trash talk](/articles/pickleball-trash-talk/) in the office before our weekly game. People told me they were looking forward to it. Somebody once wanted to bet $100 on a one-on-one match.
 
 A score gives people a reason to come back: a streak to protect, or a loss to fix. If anyone is new to it, send them [how to keep score in pickleball](/articles/how-to-keep-score-in-pickleball/) before the first game. The three-number call confuses everyone once.
 
@@ -72,6 +72,7 @@ A notebook works. So does [a spreadsheet](/articles/how-to-keep-track-of-pickleb
 A league gets boring fast if the same two people win everything. A few things help:
 
 - **Notice improvement, not only wins.** Losing 11–9 to someone who beat you 11–2 last month is news. Say it out loud.
+- **Give out [silly awards](/articles/funny-pickleball-awards/).** Make sure everyone gets one.
 - **Keep the teasing friendly.** Make fun of the shot, not the person.
 - **Don't let winners stay on all night.** It leaves the people who need the practice on the bench.
 
@@ -93,7 +94,7 @@ No. Weekly games with a running record are plenty. Add a tournament later if peo
 
 ### What if hardly anyone shows up?
 
-Play with whoever came. Two people can play singles, and three can take turns two against one. Then post about it the next day. A group that plays every week, even a small one, grows.
+Play with whoever came. Two people can play singles, and three can play [cutthroat](/articles/how-to-play-pickleball-with-3-players/), two against one. Then post about it the next day. A group that plays every week, even a small one, grows.
 
 ## The short version
 
