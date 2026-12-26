@@ -38,12 +38,12 @@ Scores are in order: Alex, Priya, Sam.
 
 | Alone | What happens | Score |
 | :-- | :-- | :-- |
-| Alex | Wins two rallies | 2, 0, 0 |
-| Alex | Loses one. Everyone moves | 2, 0, 0 |
-| Priya | Wins one | 2, 1, 0 |
-| Priya | Loses one. Everyone moves | 2, 1, 0 |
-| Sam | Loses one. Everyone moves | 2, 1, 0 |
-| Alex | Serves from the right, because 2 is even | 2, 1, 0 |
+| Alex | Wins two rallies | 2,&nbsp;0,&nbsp;0 |
+| Alex | Loses one. Everyone moves | 2,&nbsp;0,&nbsp;0 |
+| Priya | Wins one | 2,&nbsp;1,&nbsp;0 |
+| Priya | Loses one. Everyone moves | 2,&nbsp;1,&nbsp;0 |
+| Sam | Loses one. Everyone moves | 2,&nbsp;1,&nbsp;0 |
+| Alex | Serves from the right, because 2 is even | 2,&nbsp;1,&nbsp;0 |
 
 Say your own score out loud before you serve. With three scores going, somebody will lose track, and it's usually the person who's behind.
 
