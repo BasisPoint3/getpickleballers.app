@@ -18,7 +18,7 @@ query here, writes its guide, and ticks it. Intent in brackets. Reorder freely.
 ## Rankings
 
 - [ ] how do pickleball ratings work [DUPR, UTPR, and a group's own number]
-- [ ] how to rank players in a pickleball group [plus/minus explained for a group]
+- [x] how to rank players in a pickleball group [plus/minus explained for a group] → articles/how-to-keep-track-of-pickleball-scores
 - [ ] pickleball plus minus rating explained [the number]
 - [ ] DUPR alternative for casual pickleball [when you don't need a universal rating]
 - [ ] pickleball handicap system [the head start]
@@ -31,7 +31,7 @@ query here, writes its guide, and ticks it. Intent in brackets. Reorder freely.
 - [x] how to organize a pickleball league at work [the league's own story] → articles/how-to-start-a-pickleball-league-at-work
 - [x] pickleball drop in play rotation [paddle stacking, the four-off rule] → articles/how-to-rotate-pickleball-players-on-one-court
 - [ ] pickleball ladder league rules [the format]
-- [ ] pickleball league tracker spreadsheet [the Sheet, and why it stops being enough]
+- [x] pickleball league tracker spreadsheet [the Sheet, and why it stops being enough] → articles/how-to-keep-track-of-pickleball-scores
 
 ## The app's category
 

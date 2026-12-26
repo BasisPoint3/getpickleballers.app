@@ -101,4 +101,4 @@ Agree on the last call everyone remembers and play from there. Most groups keep 
 
 The serving team's score comes first, only the serving team can score, and each team gets two servers per turn except the very first. Even score, right side; odd score, left. Say the call before every serve and the rest takes care of itself. Or tap Point and Fault in [live scoring](/features#court) and let your phone remember who's serving.
 
-Got more than four people waiting to play? Here's [how to rotate players on one court](/articles/how-to-rotate-pickleball-players-on-one-court/).
+Want to know who's ahead over a whole month? Here's [how to keep track of scores for your group](/articles/how-to-keep-track-of-pickleball-scores/). Got more than four people waiting to play? Here's [how to rotate players on one court](/articles/how-to-rotate-pickleball-players-on-one-court/).
