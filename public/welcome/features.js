@@ -33,11 +33,11 @@ pickB.value = "dana";
 
 // The same trash talk the app uses (compareTalk in lib/stats/compare.ts).
 function trashTalk(a, b, aWins, bWins, aFavored) {
-  if (aWins === bWins) return `Dead even at ${aWins}–${bWins}. Somebody has to end this.`;
+  if (aWins === bWins) return `Tied at ${aWins}–${bWins}. Please settle this on the court.`;
   const [leader, chaser] = aWins > bWins ? [a, b] : [b, a];
   const [most, least] = [Math.max(aWins, bWins), Math.min(aWins, bWins)];
-  if (aFavored !== null && (aFavored ? a : b) === chaser) return `${leader} leads ${most}–${least}, but the numbers like ${chaser} next time.`;
-  if (least === 0) return `${leader} is ${most}–0 against ${chaser}. ${chaser} is due. Any day now.`;
+  if (aFavored !== null && (aFavored ? a : b) === chaser) return `${leader} leads ${most}–${least}. Our pick for the rematch? ${chaser}.`;
+  if (least === 0) return `${leader} is ${most}–0 against ${chaser}. ${chaser}, how about a plot twist?`;
   return `${leader} leads ${most}–${least}. ${chaser}, your move.`;
 }
 
@@ -141,7 +141,7 @@ const winnerOf = ({ scores: [a, b] }) => (a >= 11 && a - b >= 2 ? 0 : b >= 11 &&
 // What the app would say about each result (lib/stats/stories.ts), after the games in games.js.
 const STORIES = [
   "Alex and Dana are 5–\u20600 as a team. Still unsolved.",
-  "Upset alert: Mei and Tom take down the favorites.",
+  "Upset win for Mei and Tom. So much for the math.",
 ];
 
 const demo = $("demo");
