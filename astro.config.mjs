@@ -12,6 +12,8 @@ export default defineConfig({
     '/guides': '/articles/',
     '/guides/how-to-keep-score-in-pickleball': '/articles/how-to-keep-score-in-pickleball/',
   },
+  // Formulas in articles look like the rest of the page. See .words pre in articles.css.
+  markdown: { syntaxHighlight: false },
   integrations: [
     sitemap({
       // Plain pages in public/, which the sitemap can't find by itself.
