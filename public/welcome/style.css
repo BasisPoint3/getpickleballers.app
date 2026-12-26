@@ -450,3 +450,8 @@ main > .alert { max-width: 760px; margin-inline: auto; }
   .bob, .roll, .pop { animation: none; }
   .moment { transition: none !important; }
 }
+
+/* The founding offer: a link at the top of the home page, and how to get a spot on the pricing page. */
+.offer { min-height: 44px; padding-inline: 18px; font-size: 1rem; font-weight: 600; text-decoration: none; }
+.offer:hover { text-decoration: underline; text-underline-offset: 3px; }
+#founding { scroll-margin-top: 100px; }
