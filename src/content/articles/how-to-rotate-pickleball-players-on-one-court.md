@@ -1,6 +1,6 @@
 ---
-title: "How to Rotate 4 to 12 Pickleball Players on One Court"
-description: "One simple rule keeps the bench fair for any group size. Plus how many games everyone gets, and the two sizes that need a twist."
+title: "Pickleball Rotation on One Court for 4 to 12 Players"
+description: "Fair pickleball rotation charts for 5, 6 and 7 players on one court, what to do with 8 or 12, and one simple rule that works for any group."
 query: "pickleball rotation one court"
 publishDate: 2026-12-25
 ---
@@ -40,13 +40,44 @@ Five people can play five games where each person sits out once and partners wit
 
 | Game | Rests | Team 1 | Team 2 |
 | :-- | :-- | :-- | :-- |
-| 1 | A | B and E | C and D |
-| 2 | B | A and C | D and E |
-| 3 | C | B and D | A and E |
-| 4 | D | C and E | A and B |
-| 5 | E | A and D | B and C |
+| 1 | A | B + E | C + D |
+| 2 | B | A + C | D + E |
+| 3 | C | B + D | A + E |
+| 4 | D | C + E | A + B |
+| 5 | E | A + D | B + C |
 
 It takes a little over an hour. Whoever wins the most games wins the night, because everyone had the same partners.
+
+## Six players: six games, no repeat partners
+
+With six, two people rest each game. This chart gives everyone four games and two rests. Nobody sits out twice in a row, nobody gets the same partner twice, and you play against everyone at least once.
+
+| Game | Rests | Team 1 | Team 2 |
+| :-- | :-- | :-- | :-- |
+| 1 | A + C | D + E | B + F |
+| 2 | E + F | A + C | B + D |
+| 3 | A + B | E + F | C + D |
+| 4 | D + F | C + E | A + B |
+| 5 | B + C | A + E | D + F |
+| 6 | D + E | A + F | B + C |
+
+Plan on about an hour and a half.
+
+## Seven players: seven games, four each
+
+With seven, three people rest each game. Everyone plays four games and rests three, never twice in a row, and always with a new partner.
+
+| Game | Rests | Team 1 | Team 2 |
+| :-- | :-- | :-- | :-- |
+| 1 | B, C, G | D + F | A + E |
+| 2 | D, E, F | B + C | A + G |
+| 3 | A, B, C | D + G | E + F |
+| 4 | D, F, G | A + C | B + E |
+| 5 | A, B, E | F + G | C + D |
+| 6 | C, F, G | A + B | D + E |
+| 7 | A, D, E | C + G | B + F |
+
+That's a little under two hours, so it fills a two-hour booking.
 
 ## Eight players: two off, two on
 
@@ -79,7 +110,7 @@ The line decides who plays. It doesn't decide who's on which side. Once four peo
 - Don't repeat the last pairing.
 - If a game ends 11–2, change the teams before those four meet again.
 
-Or let your phone do it. In Pickleballers you pick your four, and it finds the fairest split it can while mixing in new pairings. That way nobody can blame whoever made the teams.
+Or let your phone do it. In [Pickleballers](/features#court) you pick your four, and it finds the fairest split it can while mixing in new pairings. That way nobody can blame whoever made the teams.
 
 ## Common questions
 
@@ -97,4 +128,4 @@ It depends on your group, but 15 minutes for a game to 11 is a good guess for pl
 
 ## The short version
 
-Four on, four off, next in line. Swap two at a time when you have eight, and shuffle every round when you have twelve. If you're still getting your group together, start with [how to start a pickleball league at work](/articles/how-to-start-a-pickleball-league-at-work/).
+Four on, four off, next in line. Use the charts for five, six or seven. Swap two at a time when you have eight, and shuffle every round when you have twelve. If you're still getting your group together, start with [how to start a pickleball league at work](/articles/how-to-start-a-pickleball-league-at-work/).

@@ -65,7 +65,7 @@ This is the part that made ours stick. Once we started writing down results, peo
 
 A score gives people a reason to come back: a streak to protect, or a loss to fix. If anyone is new to it, send them [how to keep score in pickleball](/articles/how-to-keep-score-in-pickleball/) before the first game. The three-number call confuses everyone once.
 
-A notebook works. So does a spreadsheet, until someone has to update it.
+A notebook works. So does a spreadsheet, until someone has to update it. That's why I built [a score tracker for leagues like ours](/features).
 
 ## Keep newer players happy
 

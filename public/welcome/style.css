@@ -450,3 +450,6 @@ main > .alert { max-width: 760px; margin-inline: auto; }
   .bob, .roll, .pop { animation: none; }
   .moment { transition: none !important; }
 }
+
+/* Links inside a card's words. */
+.card > p > a:not(.button), .play .words > p a { color: var(--accent-soft-foreground); text-decoration: underline; text-underline-offset: 3px; }
