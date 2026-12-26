@@ -38,3 +38,17 @@ query here, writes its guide, and ticks it. Intent in brackets. Reorder freely.
 - [ ] best pickleball score keeping app [honest comparison, the app included]
 - [ ] how to show pickleball scores on a tv [the live link]
 - [ ] pickleball score tracker apple watch [the Watch app]
+
+## What people type
+
+From Google's suggestions on December 25, 2026. They show that people search for
+these, not how many do. Search Console will tell us more once it's connected.
+
+- **The app:** pickleball score tracker app, pickleball scoring app, app to track
+  pickleball scores, pickleball league app free, pickleball leaderboard app,
+  pickleball matchup app and generator, pickleball live scoring app
+- **Sharing a court:** pickleball rotation for 6, 7 and 8 players, pickleball round
+  robin 5 players, pickleball round robin 6 players 1 court. Many add "pdf" or
+  "printable"
+- **Not used yet:** pickleball with 3 players, how to run a pickleball league,
+  pickleball spreadsheet template, corporate pickleball league

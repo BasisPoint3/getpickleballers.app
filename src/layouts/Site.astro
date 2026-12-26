@@ -13,6 +13,8 @@ interface Props {
   noindex?: boolean;
 }
 const { title, description, type = 'website', facts, noindex } = Astro.props;
+// Google cuts long titles off, so the name goes only where it fits.
+const tabTitle = title.length > 45 ? title : `${title} | Pickleballers`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const picture = new URL('/welcome/img/share.png', Astro.site).href;
 
@@ -31,7 +33,7 @@ const footer = part(/<footer class="foot">[\s\S]*?<\/footer>/);
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>{title} | Pickleballers</title>
+    <title>{tabTitle}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
