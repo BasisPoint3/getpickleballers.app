@@ -398,6 +398,7 @@ main > .alert { max-width: 760px; margin-inline: auto; }
 .privacy ul { padding-left: 20px; list-style: disc; }
 .privacy li { margin: 6px 0; }
 .privacy strong { font-weight: 600; }
+.privacy a { color: var(--accent-soft-foreground); text-decoration: underline; text-underline-offset: 3px; }
 
 /* Run it yourself */
 .pieces { display: grid; gap: 16px; }

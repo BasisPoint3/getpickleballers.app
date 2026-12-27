@@ -1,25 +1,32 @@
 ---
-import Base from '../layouts/Base.astro';
+import Site from '../layouts/Site.astro';
 import { WAITLIST_FORM_URL, APP_STORE_URL } from '../consts';
 
 // Hidden from search until there's an app to get: people looking for us should
 // find the web app. When there is, also undo it in astro.config.mjs and markdown/index.mjs.
 ---
 
-<Base title="Get the app" description="Pickleballers is in testing. Leave your email and hear when it's on the App Store." noindex>
-  <article class="prose">
-    <h1>Get the app</h1>
+<Site title="Get the iPhone app" description="The iPhone and Apple Watch app is in testing. Pickleballers already works in your phone’s browser." noindex>
+  <section class="top">
     {APP_STORE_URL ? (
-      <p><a class="btn primary" href={APP_STORE_URL}>Get it on the App Store</a></p>
+      <>
+      <h1>Get the app. <span>It’s on iPhone and Apple Watch.</span></h1>
+      <div class="actions">
+        <a class="button button--primary button--lg" href={APP_STORE_URL}>Get it on the App Store</a>
+      </div>
+      </>
     ) : (
       <>
-        <p class="lede">Pickleballers is in testing with one league, on iPhone and Apple Watch. It comes to the App Store when the league stops using a spreadsheet.</p>
-        {WAITLIST_FORM_URL ? (
-          <iframe src={WAITLIST_FORM_URL} title="Join the waitlist" width="100%" height="320" frameborder="0" style="border:0;margin:8px 0 24px"></iframe>
-        ) : (
-          <p>The waitlist opens soon. Until then, the <a href="/articles/">articles</a> cover keeping score and running a night.</p>
-        )}
+      <h1>The iPhone app <span>is still warming up.</span></h1>
+      <p>One league is testing it on iPhone and Apple Watch. You don’t have to wait to play: Pickleballers already works in your phone’s browser.</p>
+      {WAITLIST_FORM_URL && (
+        <iframe src={WAITLIST_FORM_URL} title="Join the waitlist" width="100%" height="320" style="border:0"></iframe>
+      )}
+      <div class="actions">
+        <a class="button button--primary button--lg" href="https://play.getpickleballers.app/start">Start your league</a>
+        <a class="button button--tertiary button--lg" href="/features">See what it does</a>
+      </div>
       </>
     )}
-  </article>
-</Base>
+  </section>
+</Site>
