@@ -51,6 +51,7 @@ const footer = part(/<footer class="foot">[\s\S]*?<\/footer>/);
     <link rel="icon" type="image/png" href="/welcome/img/ball-small.png" />
     <link rel="apple-touch-icon" href="/apple-icon.png" />
     <script is:inline src="/welcome/member.js"></script>
+    <link rel="preload" href="/welcome/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/welcome/heroui.css" />
     <link rel="stylesheet" href="/welcome/style.css" />
     {facts && <script is:inline type="application/ld+json" set:html={JSON.stringify(facts).replaceAll('<', '\\u003c')} />}

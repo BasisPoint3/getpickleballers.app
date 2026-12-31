@@ -6,8 +6,11 @@
  */
 @font-face { font-family: Inter; src: url("fonts/Inter-Variable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: Geist; src: url("fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+/* Stands in until Inter arrives. Stretched to Inter's size, so the page doesn't jump when they swap. */
+@font-face { font-family: "Inter Fallback"; src: local("Arial"), local("Liberation Sans"), local("Roboto"); size-adjust: 107.06%; ascent-override: 90.49%; descent-override: 22.56%; line-gap-override: 0%; }
 
-:root {
+/* .light too: HeroUI sets its own colors there, and they would win over :root. */
+:root, .light {
   /* HeroUI's settings. Our blue and gray are a shade darker, so they're easy to read. */
   --accent: oklch(0.56 0.2 255);
   --muted: oklch(0.52 0.0138 285.94);
@@ -25,7 +28,7 @@
 }
 
 html { scroll-behavior: smooth; scroll-padding-top: 88px; }
-body { margin: 0; background: var(--background); color: var(--foreground); font: 17px/1.55 Inter, system-ui, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--background); color: var(--foreground); font: 17px/1.55 Inter, "Inter Fallback", system-ui, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased; }
 svg { font-family: Geist, system-ui, sans-serif; }
 p { text-wrap: pretty; }
 main { padding-inline: var(--gutter); }
@@ -162,11 +165,15 @@ h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 600; letter-spacing: -0.
   .menu { display: block; }
 }
 @media (max-width: 640px) {
-  .nav .signin, .nav .long { display: none; }
+  .nav .signin { display: none; }
+  /* Out of sight, but still read by Google and screen readers: "Start" alone says too little. */
+  .nav .long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .actions { width: 100%; }
   .actions .button { flex: 1 1 auto; }
   .stage, .finale { border-radius: 32px; }
 }
+/* Always one above the other on a phone, so a font loading can't change how many fit in a row. */
+@media (max-width: 480px) { .actions .button { flex-basis: 100%; } }
 @media (min-width: 641px) { .menu .signin2 { display: none; } }
 @media (max-width: 350px) { .nav .logo { font-size: 1rem; gap: 8px; } .nav .open-app { padding-inline: 12px; } }
 
@@ -252,7 +259,7 @@ h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 600; letter-spacing: -0.
 .corner { display: grid; justify-items: center; gap: 18px; }
 .corner svg { width: min(180px, 100%); overflow: visible; }
 select {
-  font: 500 1.06rem Inter, system-ui, sans-serif; text-align: center; text-align-last: center;
+  font: 500 1.06rem Inter, "Inter Fallback", system-ui, sans-serif; text-align: center; text-align-last: center;
   width: 100%; max-width: 200px; min-height: 48px; padding: 0 36px; appearance: none;
   color: var(--foreground); border: 0; border-radius: 14px; cursor: pointer;
   background: var(--default) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5' fill='none' stroke='%2371717a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right 14px center / 12px no-repeat;
@@ -325,6 +332,7 @@ select {
 .play .words > p:not(.alert) { font-size: 1.1rem; }
 .play .alert { width: fit-content; background: var(--accent-soft); box-shadow: none; }
 .play .alert__title { display: block; color: var(--accent-soft-foreground); }
+.play .alert__description { color: var(--foreground); }
 .bento .card > .shout { padding-inline: 20px; }
 .versus { justify-items: center; align-items: center; text-align: center; }
 .versus > p { max-width: 34rem; }
